@@ -1,3 +1,5 @@
+Last updated: 2026-12-01
+
 # مكتبة pendulum للغة APL
 
 التواريخ والأوقات. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pendulum`.
